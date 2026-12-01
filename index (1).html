@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sembako Barokah - Berbagi Keberkahan Mudah</title>
+<meta name="description" content="Paket sembako hemat, hampers keluarga, dan donasi dengan kartu ucapan custom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">Gratis kartu ucapan custom dan kemasan khusus donasi atau hampers keluarga di setiap pembelian</div>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">Sembako Barokah<small>BERBAGI KEBERKAHAN MUDAH</small></a>
+  <nav class="nav-r" aria-label="Menu utama">
+   <a class="lnk" href="#katalog">Katalog</a>
+   <a class="lnk" href="#layanan">Layanan</a>
+   <a class="lnk" href="#cara">Cara pesan</a>
+   <button class="cartbtn" id="cartBtn" aria-label="Lihat pesanan">🛒<span class="badge" id="badge">0</span></button>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <span class="pill">Solusi berbagi dan kebutuhan bulanan terpercaya</span>
+   <h1>Kirim paket sembako dan donasi kasih sayang untuk keluarga dan sesama</h1>
+   <p>Pesan paket sembako hemat dan berkualitas. Lengkap dengan gratis kartu ucapan custom, pilihan kemasan hampers atau dus donasi rapi, dan layanan kirim langsung ke alamat orang tua, sanak keluarga, atau panti asuhan.</p>
+   <div class="btns">
+    <a class="btn" href="#katalog">Pilih paket sembako</a>
+    <a class="btn alt" id="waKonsul" href="#" target="_blank" rel="noopener">Konsultasi custom via WA</a>
+   </div>
+  </div>
+  <div>
+   <div class="stage" aria-hidden="true">
+    <span class="tag">Hemat s/d 15%</span>
+    <div class="item"><span>🍚</span>Beras 5 kg</div>
+    <div class="item mid"><span>🛢️</span>Minyak 1 L</div>
+    <div class="item"><span>🍬</span>Gula</div>
+   </div>
+   <div class="perks">
+    <div><b>100% segar</b>Produk berkualitas</div>
+    <div><b>Gratis print</b>Kartu ucapan</div>
+    <div><b>Aman dan cepat</b>Pengiriman</div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section id="katalog">
+ <div class="wrap">
+  <h2>Paket sembako pilihan keberkahan</h2>
+  <p class="sub">Dikemas higienis. Cocok untuk donasi, sedekah, bingkisan panti asuhan, atau kebutuhan bulanan keluarga.</p>
+  <div class="grid" id="katalogGrid"></div>
+ </div>
+</section>
+
+<section class="service" id="layanan">
+ <div class="wrap">
+  <div>
+   <h2>Kirim sebagai gift hampers atau donasi tanpa repot</h2>
+   <p>Ingin membahagiakan orang tua di kampung, memberikan hadiah syukuran, atau menyalurkan sedekah atas nama keluarga? Kami siap melayani pengemasan eksklusif dan amanah.</p>
+  </div>
+  <ul>
+   <li><b>Pilihan kemasan rapi dan kuat.</b> Dus karton segel amanah atau gift box hampers.</li>
+   <li><b>Gratis custom kartu ucapan cetak.</b> Tuliskan pesan doa dan harapan, kami cetak di dalam paket.</li>
+   <li><b>Laporan foto serah terima.</b> Bukti penerimaan paket dikirim ke WhatsApp Anda.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="pesanan">
+ <div class="wrap">
+  <h2>Simulasi dan pesanan Anda</h2>
+  <p class="sub">Atur jumlah paket, pilih kemasan, tulis ucapan, lalu kirim pesanan lewat WhatsApp.</p>
+  <div class="order">
+   <div>
+    <h3 style="margin-bottom:8px">Paket dipilih</h3>
+    <div id="cartList"></div>
+   </div>
+   <div>
+    <div class="field">
+     <label for="kemasan">Jenis kemasan</label>
+     <select id="kemasan"></select>
+    </div>
+    <div class="field">
+     <label for="ucapan">Pesan doa atau ucapan</label>
+     <textarea id="ucapan" placeholder="Contoh: Semoga berkah dan sehat selalu ya, Ibu di rumah."></textarea>
+     <p class="mut" style="margin-top:6px">Kartu ucapan dicetak otomatis saat Anda memesan lewat WhatsApp.</p>
+    </div>
+    <div class="field">
+     <label for="alamat">Alamat pengiriman</label>
+     <textarea id="alamat" placeholder="Nama penerima, alamat lengkap, nomor HP"></textarea>
+    </div>
+    <div class="sum" id="sum"></div>
+    <button class="btn" id="kirim" style="width:100%">Kirim pesanan via WhatsApp</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="cara" style="background:var(--mint)">
+ <div class="wrap">
+  <h2>Cara pesan</h2>
+  <p class="sub">Tiga langkah, tanpa daftar akun.</p>
+  <div class="steps">
+   <div class="step"><b>1</b><h3>Pilih paket</h3><p class="mut">Tambahkan paket sembako ke keranjang.</p></div>
+   <div class="step"><b>2</b><h3>Isi kartu ucapan</h3><p class="mut">Tulis doa dan alamat tujuan pengiriman.</p></div>
+   <div class="step"><b>3</b><h3>Kami antar</h3><p class="mut">Pesanan dikonfirmasi lewat WhatsApp, lalu diantar dengan amanah.</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <h4>Sembako Barokah</h4>
+   <p>Platform penyedia paket sembako hemat, hampers keluarga, dan penyaluran donasi amanah.</p>
+  </div>
+  <div>
+   <h4>Navigasi</h4>
+   <a href="#top">Beranda</a><a href="#katalog">Katalog paket</a><a href="#layanan">Layanan donasi</a><a href="#pesanan">Simulasi harga</a>
+  </div>
+  <div>
+   <h4>Kontak</h4>
+   <p>Senin sampai Minggu, 08.00 sampai 20.00 WIB</p>
+   <p id="ftTel"></p>
+   <p id="ftMail"></p>
+  </div>
+ </div>
+ <div class="wrap"><p class="cp">© 2026 Sembako Barokah. Semua hak dilindungi.</p></div>
+</footer>
+
+<dialog id="dlg">
+ <h3 id="dlgTitle"></h3>
+ <ol id="dlgList"></ol>
+ <div class="btns"><button class="btn" id="dlgAdd">Tambah ke keranjang</button><button class="btn alt" id="dlgClose">Tutup</button></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
